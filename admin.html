@@ -44,8 +44,10 @@
   <div class="card">
     <h1>🔐 Admin Login</h1>
     <p class="sub">Student Management System</p>
+    <p class="sub" style="margin-top:-16px;font-size:.8rem;">Signing in here also unlocks Edit mode.</p>
 
     <form id="loginForm" method="POST" autocomplete="on">
+      <input type="hidden" name="unlock_edit_mode" value="1">
       <div class="field">
         <label for="username">User ID</label>
         <input type="text" id="username" name="username" placeholder="admin"
